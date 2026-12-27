@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="24" viewBox="0 0 188 24" role="img" aria-label="Status: v1.1.0 Active Dev">
+  <clipPath id="r"><rect width="188" height="24" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="58" height="24" fill="#18181B"/>
+    <rect x="58" width="130" height="24" fill="#E53935"/>
+  </g>
+  <rect x="0.5" y="0.5" width="187" height="23" rx="3.5" fill="none" stroke="#2B2B33"/>
+  <g text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600">
+    <text x="29" y="15.5" fill="#E4E4E7">STATUS</text>
+    <text x="123" y="15.5" fill="#FFFFFF">v1.1.0 Active Dev</text>
+  </g>
+</svg>

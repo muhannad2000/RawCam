@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="24" viewBox="0 0 260 24" role="img" aria-label="Privacy: 100% Offline, Zero Internet">
+  <clipPath id="r"><rect width="260" height="24" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="64" height="24" fill="#18181B"/>
+    <rect x="64" width="196" height="24" fill="#10B981"/>
+  </g>
+  <rect x="0.5" y="0.5" width="259" height="23" rx="3.5" fill="none" stroke="#2B2B33"/>
+  <g text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600">
+    <text x="32" y="15.5" fill="#E4E4E7">PRIVACY</text>
+    <text x="162" y="15.5" fill="#09090B">100% Offline &#183; Zero Internet</text>
+  </g>
+</svg>

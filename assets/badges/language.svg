@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="24" viewBox="0 0 178 24" role="img" aria-label="Language: Kotlin + GLSL">
+  <clipPath id="r"><rect width="178" height="24" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="74" height="24" fill="#18181B"/>
+    <rect x="74" width="104" height="24" fill="#F59E0B"/>
+  </g>
+  <rect x="0.5" y="0.5" width="177" height="23" rx="3.5" fill="none" stroke="#2B2B33"/>
+  <g text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600">
+    <text x="37" y="15.5" fill="#E4E4E7">LANGUAGE</text>
+    <text x="126" y="15.5" fill="#09090B">Kotlin + GLSL</text>
+  </g>
+</svg>

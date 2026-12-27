@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%2011%2B%20(API%2030%2B)-10B981?style=flat-square" alt="Android 11+" />
-  <img src="https://img.shields.io/badge/Language-Kotlin%20%2B%20GLSL-F59E0B?style=flat-square" alt="Kotlin + GLSL" />
-  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-38BDF8?style=flat-square" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Offline%20%C2%B7%20Zero%20Internet-10B981?style=flat-square" alt="100% Offline" />
-  <img src="https://img.shields.io/badge/Status-v1.1.0%20Active%20Development-E53935?style=flat-square" alt="v1.1.0" />
+  <img src="assets/badges/platform.svg" alt="Android 11+" />
+  <img src="assets/badges/language.svg" alt="Kotlin + GLSL" />
+  <img src="assets/badges/ui.svg" alt="Jetpack Compose" />
+  <img src="assets/badges/privacy.svg" alt="100% Offline" />
+  <img src="assets/badges/version.svg" alt="v1.1.0" />
 </p>
 
 > **Note:** This public repository showcases the concept, architecture, build milestones, technology stack, and custom branding of **RawCam**. The full application source code is maintained in a separate private repository.
